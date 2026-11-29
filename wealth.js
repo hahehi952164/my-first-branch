@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【29/11/2026】Bitcoin 每日速報：現價 $59,127.12 USD（24h 1.17%）",
+    "description": "今日 BTC 現價約 $59,127.12 USD（約 HK$462,959.63），過去 24 小時📉 跌咗 1.17%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,127.12 USD\n• 港元現價：約 HK$462,959.63\n• 24 小時走勢：📉 跌咗 1.17%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic - Forbes\n3. A 'death cross' in the bitcoin (BTC) price is coming: Crypto Daily - CoinDesk\n4. Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030? - Yahoo Finance\n5. Strategy Just Bought Bitcoin for the 4th Straight Week. So Why Aren't Crypto Investors Bullish on MSTR Stock? - The Motley Fool",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【28/11/2026】Bitcoin 每日速報：現價 $59,865.23 USD（24h 1.21%）",
     "description": "今日 BTC 現價約 $59,865.23 USD（約 HK$468,738.92），過去 24 小時📉 跌咗 1.21%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,865.23 USD\n• 港元現價：約 HK$468,738.92\n• 24 小時走勢：📉 跌咗 1.21%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. A 'death cross' in the bitcoin (BTC) price is coming: Crypto Daily - CoinDesk\n3. Bitcoin on course to end seven-week losing streak while trailing stock rebound - CoinDesk\n4. Bitcoin Tops $60,000 as Risk Assets Rise in Holiday Trading - Yahoo Finance\n5. Strategy Just Bought Bitcoin for the 4th Straight Week. So Why Aren't Crypto Investors Bullish on MSTR Stock? - The Motley Fool",
