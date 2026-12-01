@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【1/12/2026】Bitcoin 每日速報：現價 $59,458.75 USD（24h 0.68%）",
+    "description": "今日 BTC 現價約 $59,458.75 USD（約 HK$465,820.12），過去 24 小時📉 跌咗 0.68%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,458.75 USD\n• 港元現價：約 HK$465,820.12\n• 24 小時走勢：📉 跌咗 0.68%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Tiny Caribbean island turns to Belgian Bitcoin tycoon to help save its economy as citizenship program ends - PBS\n3. Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg.com\n4. Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC - CoinDesk\n5. Michael Saylor's Strategy buys $71.5M in bitcoin this week - Yahoo Finance",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【30/11/2026】Bitcoin 每日速報：現價 $59,949.76 USD（24h 1.30%）",
     "description": "今日 BTC 現價約 $59,949.76 USD（約 HK$469,425.82），過去 24 小時📈 升咗 1.30%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,949.76 USD\n• 港元現價：約 HK$469,425.82\n• 24 小時走勢：📈 升咗 1.30%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. ‘FTX Moment’—Donald Trump’s Crypto Empire Is Suddenly Crashing Down As ‘Death Spiral’ Fears Spark Bitcoin Price Crash Panic - Forbes\n3. Bitcoin mining electricity costs exceed market price for second time - Crypto Briefing\n4. Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News - Breaking News, Latest News and Videos\n5. Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist - Yahoo Finance",
