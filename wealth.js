@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【3/12/2026】Bitcoin 每日速報：現價 $59,486.32 USD（24h 0.33%）",
+    "description": "今日 BTC 現價約 $59,486.32 USD（約 HK$465,988.22），過去 24 小時📉 跌咗 0.33%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,486.32 USD\n• 港元現價：約 HK$465,988.22\n• 24 小時走勢：📉 跌咗 0.33%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk\n3. To clear debt, Trump Media borrows $450M against Bitcoin - Yahoo Finance\n4. AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ\n5. Live updates: Bitcoin holding near $60,000 with interest rates back on the rise - CoinDesk",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【2/12/2026】Bitcoin 每日速報：現價 $59,706.18 USD（24h 0.67%）",
     "description": "今日 BTC 現價約 $59,706.18 USD（約 HK$468,051.29），過去 24 小時📈 升咗 0.67%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,706.18 USD\n• 港元現價：約 HK$468,051.29\n• 24 小時走勢：📈 升咗 0.67%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk\n3. Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe - CoinDesk\n4. Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet - Investor's Business Daily\n5. Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
