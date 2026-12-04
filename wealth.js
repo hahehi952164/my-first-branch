@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【4/12/2026】Bitcoin 每日速報：現價 $52,683.73 USD（24h 11.42%）",
+    "description": "今日 BTC 現價約 $52,683.73 USD（約 HK$412,801.74），過去 24 小時📉 跌咗 11.42%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$52,683.73 USD\n• 港元現價：約 HK$412,801.74\n• 24 小時走勢：📉 跌咗 11.42%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Stocks rise, bitcoin tumbles on encryption worries - Reuters\n3. AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ\n4. Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’ - Yahoo Finance\n5. Adrian Grenier To Star In Bitcoin Thriller Series 'Self Custody' - Deadline",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【3/12/2026】Bitcoin 每日速報：現價 $59,486.32 USD（24h 0.33%）",
     "description": "今日 BTC 現價約 $59,486.32 USD（約 HK$465,988.22），過去 24 小時📉 跌咗 0.33%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$59,486.32 USD\n• 港元現價：約 HK$465,988.22\n• 24 小時走勢：📉 跌咗 0.33%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments - CoinDesk\n3. To clear debt, Trump Media borrows $450M against Bitcoin - Yahoo Finance\n4. AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ\n5. Live updates: Bitcoin holding near $60,000 with interest rates back on the rise - CoinDesk",
