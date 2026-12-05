@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【5/12/2026】Bitcoin 每日速報：現價 $43,904.18 USD（24h 16.78%）",
+    "description": "今日 BTC 現價約 $43,904.18 USD（約 HK$344,619.08），過去 24 小時📉 跌咗 16.78%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$43,904.18 USD\n• 港元現價：約 HK$344,619.08\n• 24 小時走勢：📉 跌咗 16.78%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns - WSJ\n3. Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance\n4. Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels - CNBC\n5. Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【4/12/2026】Bitcoin 每日速報：現價 $52,683.73 USD（24h 11.42%）",
     "description": "今日 BTC 現價約 $52,683.73 USD（約 HK$412,801.74），過去 24 小時📉 跌咗 11.42%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$52,683.73 USD\n• 港元現價：約 HK$412,801.74\n• 24 小時走勢：📉 跌咗 11.42%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Stocks rise, bitcoin tumbles on encryption worries - Reuters\n3. AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ\n4. Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’ - Yahoo Finance\n5. Adrian Grenier To Star In Bitcoin Thriller Series 'Self Custody' - Deadline",
