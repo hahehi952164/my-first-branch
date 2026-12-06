@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【6/12/2026】Bitcoin 每日速報：現價 $43,200.71 USD（24h 1.71%）",
+    "description": "今日 BTC 現價約 $43,200.71 USD（約 HK$338,464.42），過去 24 小時📉 跌咗 1.71%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$43,200.71 USD\n• 港元現價：約 HK$338,464.42\n• 24 小時走勢：📉 跌咗 1.71%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance\n3. Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop - TradingView\n4. Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters\n5. Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【5/12/2026】Bitcoin 每日速報：現價 $43,904.18 USD（24h 16.78%）",
     "description": "今日 BTC 現價約 $43,904.18 USD（約 HK$344,619.08），過去 24 小時📉 跌咗 16.78%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$43,904.18 USD\n• 港元現價：約 HK$344,619.08\n• 24 小時走勢：📉 跌咗 16.78%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns - WSJ\n3. Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance\n4. Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels - CNBC\n5. Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily",
