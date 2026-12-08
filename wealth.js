@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【8/12/2026】Bitcoin 每日速報：現價 $46,950.57 USD（24h 1.63%）",
+    "description": "今日 BTC 現價約 $46,950.57 USD（約 HK$367,937.58），過去 24 小時📈 升咗 1.63%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$46,950.57 USD\n• 港元現價：約 HK$367,937.58\n• 24 小時走勢：📈 升咗 1.63%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’ - CNBC\n3. Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC\n4. Robert Kiyosaki surprisingly dumps all his crypto: 'I'm 100% out of crypto' as bitcoin crash deepens - Yahoo Finance\n5. Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy - Bloomberg.com",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【7/12/2026】Bitcoin 每日速報：現價 $46,517.13 USD（24h 8.02%）",
     "description": "今日 BTC 現價約 $46,517.13 USD（約 HK$364,514.29），過去 24 小時📈 升咗 8.02%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$46,517.13 USD\n• 港元現價：約 HK$364,514.29\n• 24 小時走勢：📈 升咗 8.02%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC\n3. Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg\n4. Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance\n5. Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
