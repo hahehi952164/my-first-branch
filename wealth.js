@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【10/12/2026】Bitcoin 每日速報：現價 $49,601.25 USD（24h 3.96%）",
+    "description": "今日 BTC 現價約 $49,601.25 USD（約 HK$388,285.87），過去 24 小時📈 升咗 3.96%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$49,601.25 USD\n• 港元現價：約 HK$388,285.87\n• 24 小時走勢：📈 升咗 3.96%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist - Yahoo Finance\n3. Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC\n4. Google researchers model 21-second BTC key attack with quantum computers not yet built - CoinDesk\n5. Texas lost half of its $10 million Bitcoin investment - The Texas Tribune",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【9/12/2026】Bitcoin 每日速報：現價 $47,333.44 USD（24h 0.90%）",
     "description": "今日 BTC 現價約 $47,333.44 USD（約 HK$370,558.37），過去 24 小時📈 升咗 0.90%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,333.44 USD\n• 港元現價：約 HK$370,558.37\n• 24 小時走勢：📈 升咗 0.90%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Is bitcoin dead, for real this time? - The Economist\n3. Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's\n4. Bitcoin was bearish coming into this year, still bullish long term: VanEck CEO - Fox Business\n5. The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. - Yahoo Finance",
