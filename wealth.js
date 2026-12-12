@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【12/12/2026】Bitcoin 每日速報：現價 $47,285.88 USD（24h 0.14%）",
+    "description": "今日 BTC 現價約 $47,285.88 USD（約 HK$370,246.04），過去 24 小時📈 升咗 0.14%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,285.88 USD\n• 港元現價：約 HK$370,246.04\n• 24 小時走勢：📈 升咗 0.14%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Is Bitcoin dead, for real this time? - The Economist\n3. Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins - CoinDesk\n4. Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today - The Block\n5. Ledger Confirms Taproot Flaw, Tells Users To Move Funds - Bitcoin Magazine",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【11/12/2026】Bitcoin 每日速報：現價 $47,296.34 USD（24h 3.19%）",
     "description": "今日 BTC 現價約 $47,296.34 USD（約 HK$370,471.49），過去 24 小時📉 跌咗 3.19%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,296.34 USD\n• 港元現價：約 HK$370,471.49\n• 24 小時走勢：📉 跌咗 3.19%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist - Yahoo Finance\n3. Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC\n4. Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds - The Quantum Insider\n5. Is Bitcoin dead, for real this time? - The Economist",
