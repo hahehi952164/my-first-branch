@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【16/12/2026】Bitcoin 每日速報：現價 $44,376.6 USD（24h 2.87%）",
+    "description": "今日 BTC 現價約 $44,376.6 USD（約 HK$347,795.27），過去 24 小時📉 跌咗 2.87%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$44,376.6 USD\n• 港元現價：約 HK$347,795.27\n• 24 小時走勢：📉 跌咗 2.87%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ\n3. Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC - The Hacker News\n4. Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets - Yahoo Finance\n5. Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【15/12/2026】Bitcoin 每日速報：現價 $45,626.55 USD（24h 3.28%）",
     "description": "今日 BTC 現價約 $45,626.55 USD（約 HK$357,454.67），過去 24 小時📉 跌咗 3.28%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$45,626.55 USD\n• 港元現價：約 HK$357,454.67\n• 24 小時走勢：📉 跌咗 3.28%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up - Decrypt\n3. A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error - CoinDesk\n4. Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture - Yahoo Finance\n5. Mapping the Market: Bitcoin on the verge of bigger losses - Reuters",
