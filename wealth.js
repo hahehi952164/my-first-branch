@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【18/12/2026】Bitcoin 每日速報：現價 $45,199.45 USD（24h 2.00%）",
+    "description": "今日 BTC 現價約 $45,199.45 USD（約 HK$353,945.34），過去 24 小時📈 升咗 2.00%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$45,199.45 USD\n• 港元現價：約 HK$353,945.34\n• 24 小時走勢：📈 升咗 2.00%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Crypto crash punishes Trump-backed firms over aggressive bitcoin bets - Reuters\n3. AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical - The Hacker News\n4. Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance\n5. Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor - Yahoo Tech",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【17/12/2026】Bitcoin 每日速報：現價 $44,333.64 USD（24h 0.18%）",
     "description": "今日 BTC 現價約 $44,333.64 USD（約 HK$347,324.9），過去 24 小時📉 跌咗 0.18%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$44,333.64 USD\n• 港元現價：約 HK$347,324.9\n• 24 小時走勢：📉 跌咗 0.18%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post\n3. Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 - Bitcoin Magazine\n4. Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 - CNBC\n5. Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks - CoinDesk",
