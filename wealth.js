@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【21/12/2026】Bitcoin 每日速報：現價 $45,504.79 USD（24h 2.01%）",
+    "description": "今日 BTC 現價約 $45,504.79 USD（約 HK$356,487.09），過去 24 小時📉 跌咗 2.01%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$45,504.79 USD\n• 港元現價：約 HK$356,487.09\n• 24 小時走勢：📉 跌咗 2.01%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. 'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbes\n3. Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’ - Yahoo Finance\n4. Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations - CoinDesk\n5. Bitcoin likely to remain subdued next year after a painful 2026 - Reuters",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【20/12/2026】Bitcoin 每日速報：現價 $46,464.34 USD（24h 0.90%）",
     "description": "今日 BTC 現價約 $46,464.34 USD（約 HK$364,109.82），過去 24 小時📉 跌咗 0.90%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$46,464.34 USD\n• 港元現價：約 HK$364,109.82\n• 24 小時走勢：📉 跌咗 0.90%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin likely to remain subdued next year after a painful 2026 - Reuters\n3. AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical - The Hacker News\n4. Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’ - Yahoo Finance\n5. Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg",
