@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【23/12/2026】Bitcoin 每日速報：現價 $47,245.31 USD（24h 3.71%）",
+    "description": "今日 BTC 現價約 $47,245.31 USD（約 HK$370,199.24），過去 24 小時📈 升咗 3.71%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,245.31 USD\n• 港元現價：約 HK$370,199.24\n• 24 小時走勢：📈 升咗 3.71%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin rises 6% to $47,580 - Reuters\n3. KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear - CNBC\n4. On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Finance Australia\n5. Live updates: Bitcoin jolted higher after Anthropic research note on cryptography - CoinDesk",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【22/12/2026】Bitcoin 每日速報：現價 $45,097.33 USD（24h 1.38%）",
     "description": "今日 BTC 現價約 $45,097.33 USD（約 HK$353,238.27），過去 24 小時📉 跌咗 1.38%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$45,097.33 USD\n• 港元現價：約 HK$353,238.27\n• 24 小時走勢：📉 跌咗 1.38%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com\n3. Coinbase CEO Says ‘Post-Quantum Migration Is Well Underway’ – Exchange’s Bitcoin Security Overhaul Reaches 92% - Yahoo Finance\n4. Current price of Bitcoin for December 21, 2026 - Fortune\n5. Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Motley Fool",
