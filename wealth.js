@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【24/12/2026】Bitcoin 每日速報：現價 $47,120.72 USD（24h 0.12%）",
+    "description": "今日 BTC 現價約 $47,120.72 USD（約 HK$369,251.78），過去 24 小時📉 跌咗 0.12%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,120.72 USD\n• 港元現價：約 HK$369,251.78\n• 24 小時走勢：📉 跌咗 0.12%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC\n3. How Rare Could Owning One Whole Bitcoin Eventually Become? - Yahoo Finance\n4. How Rare Could Owning One Whole Bitcoin Eventually Become? - The Globe and Mail\n5. Bitcoin Is Making the Wrong Kind of History. Is It Time to Buy? - Barron's",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【23/12/2026】Bitcoin 每日速報：現價 $47,245.31 USD（24h 3.71%）",
     "description": "今日 BTC 現價約 $47,245.31 USD（約 HK$370,199.24），過去 24 小時📈 升咗 3.71%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,245.31 USD\n• 港元現價：約 HK$370,199.24\n• 24 小時走勢：📈 升咗 3.71%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin rises 6% to $47,580 - Reuters\n3. KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear - CNBC\n4. On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Finance Australia\n5. Live updates: Bitcoin jolted higher after Anthropic research note on cryptography - CoinDesk",
