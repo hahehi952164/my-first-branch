@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【26/12/2026】Bitcoin 每日速報：現價 $48,837.82 USD（24h 0.98%）",
+    "description": "今日 BTC 現價約 $48,837.82 USD（約 HK$382,851.07），過去 24 小時📉 跌咗 0.98%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$48,837.82 USD\n• 港元現價：約 HK$382,851.07\n• 24 小時走勢：📉 跌咗 0.98%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Opinion | The battle for bitcoin’s future is about to begin - The Washington Post\n3. China’s bitcoin mining ban could reach factories supplying BTC miners worldwide - CoinDesk\n4. Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk\n5. 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【25/12/2026】Bitcoin 每日速報：現價 $49,342.58 USD（24h 4.68%）",
     "description": "今日 BTC 現價約 $49,342.58 USD（約 HK$386,754.15），過去 24 小時📈 升咗 4.68%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$49,342.58 USD\n• 港元現價：約 HK$386,754.15\n• 24 小時走勢：📈 升咗 4.68%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. BTC price analysis: Focus on triangular pattern - CoinDesk\n3. Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com\n4. Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - Yahoo Finance\n5. A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? - The Motley Fool",
