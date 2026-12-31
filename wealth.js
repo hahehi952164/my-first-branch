@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【31/12/2026】Bitcoin 每日速報：現價 $51,312.44 USD（24h 7.29%）",
+    "description": "今日 BTC 現價約 $51,312.44 USD（約 HK$402,545.9），過去 24 小時📈 升咗 7.29%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$51,312.44 USD\n• 港元現價：約 HK$402,545.9\n• 24 小時走勢：📈 升咗 7.29%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 - CNBC\n3. It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock - Forbes\n4. Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security - Yahoo Finance\n5. Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【30/12/2026】Bitcoin 每日速報：現價 $47,858.59 USD（24h 2.59%）",
     "description": "今日 BTC 現價約 $47,858.59 USD（約 HK$375,325.19），過去 24 小時📉 跌咗 2.59%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$47,858.59 USD\n• 港元現價：約 HK$375,325.19\n• 24 小時走勢：📉 跌咗 2.59%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. The Iran war tested crypto. Here's how Dubai and bitcoin fared - CNBC\n3. Was 2026 the year that bitcoin ran out of hype? | Nils Pratley - The Guardian\n4. Bitcoin's 45% crash may be masking an even bigger threat to crypto - Yahoo Finance\n5. New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-offs, and a voter-approved income tax rate cap - ABC11 News",
