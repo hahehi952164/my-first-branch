@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【1/1/2027】Bitcoin 每日速報：現價 $49,097.38 USD（24h 4.37%）",
+    "description": "今日 BTC 現價約 $49,097.38 USD（約 HK$385,072.91），過去 24 小時📉 跌咗 4.37%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$49,097.38 USD\n• 港元現價：約 HK$385,072.91\n• 24 小時走勢：📉 跌咗 4.37%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin Has Flunked Every Test - WSJ\n3. 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk\n4. Is Bitcoin Too Cheap to Ignore at $49,300? - The Motley Fool\n5. Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far - Yahoo Finance",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【31/12/2026】Bitcoin 每日速報：現價 $51,312.44 USD（24h 7.29%）",
     "description": "今日 BTC 現價約 $51,312.44 USD（約 HK$402,545.9），過去 24 小時📈 升咗 7.29%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$51,312.44 USD\n• 港元現價：約 HK$402,545.9\n• 24 小時走勢：📈 升咗 7.29%\n\n💬 今日小點評\n今日個市有啲起色，離發達大計又行近一步！不過記得保持冷靜，切忌盲目高追。\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 - CNBC\n3. It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock - Forbes\n4. Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security - Yahoo Finance\n5. Bitcoin jumps above $51,000, and ZEC and DASH steal the show - CoinDesk",
