@@ -1,6 +1,14 @@
 // 「發達大計」資料（由 GitHub Actions 每日自動更新）
 window.wealthData = [
   {
+    "title": "【2/1/2027】Bitcoin 每日速報：現價 $46,980 USD（24h 4.25%）",
+    "description": "今日 BTC 現價約 $46,980 USD（約 HK$368,525.34），過去 24 小時📉 跌咗 4.25%。",
+    "fullContent": "📊 今日市場數據速覽\n• 美元現價：$46,980 USD\n• 港元現價：約 HK$368,525.34\n• 24 小時走勢：📉 跌咗 4.25%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch\n3. Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026 - Decrypt\n4. Bitcoin Has Flunked Every Test - WSJ\n5. Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance",
+    "tag": "每日自動速報",
+    "image": "",
+    "download": ""
+  },
+  {
     "title": "【1/1/2027】Bitcoin 每日速報：現價 $49,097.38 USD（24h 4.37%）",
     "description": "今日 BTC 現價約 $49,097.38 USD（約 HK$385,072.91），過去 24 小時📉 跌咗 4.37%。",
     "fullContent": "📊 今日市場數據速覽\n• 美元現價：$49,097.38 USD\n• 港元現價：約 HK$385,072.91\n• 24 小時走勢：📉 跌咗 4.37%\n\n💬 今日小點評\n今日個市稍為回調，當係畀機會大家深呼吸、睇定啲先再算！\n\n📰 最新 Bitcoin 焦點新聞\n1. Google News\n2. Bitcoin Has Flunked Every Test - WSJ\n3. 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk\n4. Is Bitcoin Too Cheap to Ignore at $49,300? - The Motley Fool\n5. Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far - Yahoo Finance",
